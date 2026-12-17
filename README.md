@@ -14,3 +14,4 @@ I learned how to manage variables to track cumulative scores, using .lower() so 
 Future Improvements:
 - adding a play again loop so users don't have to restart the script manually
 - I want to learn to randomize the question order
+- Run quiz_game.py using Python, or download quiz_game.exe from the Releases section to play without needing Python installed.
