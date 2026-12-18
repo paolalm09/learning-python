@@ -8,15 +8,15 @@ This is a simple 8-question quiz that determines whether the user can name each 
 
 thats how it looks once completed
 
-Dependencies
+**Dependencies**:
 Python 3.x must be installed to run the program.
 No additional libraries or packages are required because the game only uses built-in Python functions.
 Compatible with Windows, macOS, and Linux.
 A terminal or command prompt is needed to run the game.
 
-**Installing**
+**Installing**:
 (I think this should work or if not just use the demo link)
-Executing Program
+**Executing Program**:
 Open your terminal or command prompt
 Go to the folder containing quiz_game.py
 Run command:
@@ -31,14 +31,14 @@ Your score will update after each correct answer.
 At the end of the quiz, your final score will be shown out of 8.
 You can choose to play again or exit the program.
 
-Help
+**Help**:
 Make sure Python 3 is installed if the program does not run.
 Check that you are running the command from the correct folder containing quiz_game.py.
 If the python command doesn't work maybe try using python3 instead.
 Please make sure your answers are spelled correctly. The game should ignore capitalization, so answers like MERCURY, Mercury, and mercury should all be accepted.
 If you have any other issues then check that your Python installation is working correctly.
 
-What I learned:
+**What I learned**:
 I learned how to manage variables to track cumulative scores, using .lower() so the user doesn't get marked wrong for their capitalization, and type casting integers into strings (str()) so it comes out looking clean in the terminal when the print statement gets outputted
 Future Improvements:
 - adding a play again loop so users don't have to restart the script manually
