@@ -3,8 +3,10 @@ these are some mini projects I am doing to get more comfortable with learning an
 
 # Solar System Quiz
 This is a simple 8-question quiz that determines whether the user can name each of the planets in order of how close they are to the sun.
+
 <img width="348" height="374" alt="Screenshot 2026-11-21 193621" src="https://github.com/user-attachments/assets/5d357615-ad06-4f4c-a0b3-d17b23f376f6" />
-    thats how it looks once completed
+
+thats how it looks once completed
 **Dependencies**
 Python 3.x must be installed to run the program.
 No additional libraries or packages are required because the game only uses built-in Python functions.
